@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Crypto Tracker</title>
+    <link rel="icon" href="images/cryptocurrency.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <input type="text" id="search" placeholder="Search Coin">
+
+        <button id="searchBtn">Search</button>
+
+        <button id="sortMkt">Sort By Market Cap</button>
+
+        <button id="sortPer">Sort By Percentage</button>
+
+        <table border="1" width="100%">
+
+            <thead>
+                <tr>
+                    <th>Image</th>
+                    <th>Name</th>
+                    <th>Symbol</th>
+                    <th>Current Price</th>
+                    <th>Total Volume</th>
+                    <th>Percentage</th>
+                    <th>Market Cap</th>
+                </tr>
+            </thead>
+
+            <tbody id="tableBody">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
